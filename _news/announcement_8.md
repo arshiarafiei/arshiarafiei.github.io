@@ -5,4 +5,4 @@ inline: true
 related_posts: false
 ---
 
-Our paper on **Actions Have Consequences: Policy Causality in MDPs** has been accepted to **AAAI 2027**.
+🚀 Our paper on **Actions Have Consequences: Policy Causality in MDPs** has been accepted to **AAAI 2027**.
